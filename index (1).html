@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stella Fairhurst</title>
+<meta name="description" content="Stella Fairhurst, Artificial Intelligence MSc student at the University of St Andrews. Projects and write-ups.">
+<meta property="og:title" content="Stella Fairhurst">
+<meta property="og:description" content="Artificial Intelligence MSc student at the University of St Andrews. Projects and write-ups.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23102a43'/%3E%3Cpath d='M16 4l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='%23ffe2a8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#102a43;--soft:#4a6075;--line:#cfd9e1;--link:#a33d22;--star:#c9d3db;--lit:#dd6b45;--sea:#0c2236}
+@media(prefers-color-scheme:dark){:root{--bg:#0c2236;--ink:#eef3f6;--soft:#afc0cd;--line:#2c475e;--link:#ffb493;--star:#3d5a72;--lit:#ffd98f;--sea:#081827}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mulish,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+.in{max-width:1160px;margin:auto;padding-inline:max(20px,5vw)}
+a{color:var(--link);text-underline-offset:4px}
+:focus-visible{outline:3px solid #ffd98f;outline-offset:4px}
+
+/* Hero */
+header{color:#fff;background:radial-gradient(circle at 40px 60px,#fff9 1px,#0000 2px) 0 -36px/310px 270px repeat-x,radial-gradient(circle at 150px 90px,#fff7 1px,#0000 2px) 0 -40px/230px 210px repeat-x,linear-gradient(#0d2440 0,#1b4460 45%,#5f7f8c 72%,#f0a283 92%)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:center;padding-top:clamp(36px,6vw,76px)}
+h1{font-size:clamp(44px,7vw,82px)}
+.top p{font-size:clamp(17px,1.7vw,20px);max-width:32em;margin:20px 0 0}
+.sky{display:block;width:100%;max-width:540px;margin:auto}
+.sky a{fill:#fff;font:17px Mulish,sans-serif;text-decoration:none}
+.sky a:hover text{text-decoration:underline}
+.sky .s{fill:#a8bfcb}
+.sky .done .s{fill:#ffe2a8}.sky .glow{opacity:0}.sky .done .glow{opacity:.28}
+.coast{display:block;width:100%;height:clamp(190px,30vw,400px)}
+
+/* Projects */
+main{padding-block:clamp(48px,7vw,88px)}
+h2{font-size:clamp(32px,4vw,46px)}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,80px);margin-top:28px}
+article{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;padding:28px 0;border-top:1px solid var(--line);scroll-margin-top:20px}
+article svg{width:40px;fill:var(--star)}
+article.done svg{fill:var(--lit)}
+h3{font-size:27px;padding-top:4px}
+article p{margin:8px 0 0}
+.status{color:var(--soft);font-size:15px}
+footer{background:var(--sea);color:#fff;padding-block:36px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center}
+footer a{color:#ffd0b8}
+footer span{margin-right:auto}
+
+@media(max-width:760px){.sky a{font-size:23px}.top,.list{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in top">
+    <div>
+      <h1>Stella Fairhurst</h1>
+      <!-- BIO: edit these two sentences -->
+      <p>I’m studying for an MSc in Artificial Intelligence at the University of St Andrews. Over the Christmas break I’m building four small projects and writing up what I learn from each one.</p>
+    </div>
+
+    <!-- CONSTELLATION: when a project is finished, add class="done" to its link here and to its article below -->
+    <svg class="sky" viewBox="0 0 520 330" role="group" aria-label="My four projects, drawn as a constellation">
+      <defs><path id="star" d="M0-17l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"/></defs>
+      <path d="M85 215L205 85 335 165 440 60" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/>
+      <a href="#portfolio"><circle class="glow" cx="85" cy="215" r="30" fill="#ffe2a8"/><use class="s" href="#star" x="85" y="215"/><text x="85" y="262" text-anchor="middle">Portfolio</text></a>
+      <a href="#extension"><circle class="glow" cx="205" cy="85" r="30" fill="#ffe2a8"/><use class="s" href="#star" x="205" y="85"/><text x="205" y="48" text-anchor="middle">Extension</text></a>
+      <a href="#data"><circle class="glow" cx="335" cy="165" r="30" fill="#ffe2a8"/><use class="s" href="#star" x="335" y="165"/><text x="335" y="212" text-anchor="middle">Data story</text></a>
+      <a href="#ai-tool"><circle class="glow" cx="440" cy="60" r="30" fill="#ffe2a8"/><use class="s" href="#star" x="440" y="60"/><text x="440" y="107" text-anchor="middle">AI tool</text></a>
+    </svg>
+  </div>
+
+  <svg class="coast" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The ruined cathedral and tower at St Andrews above the sea at dusk">
+    <path d="M0 262C220 236 380 250 560 262S980 226 1440 250V340H0z" fill="#8c7f86"/>
+    <!-- St Rule's Tower -->
+    <path d="M602 78h52v200h-52z" fill="#33475a"/><path d="M638 78h16v200h-16z" fill="#223448"/>
+    <path d="M598 70h60v11h-60zM598 62h9v9h-9zM615 62h9v9h-9zM632 62h9v9h-9zM649 62h9v9h-9z" fill="#33475a"/>
+    <path d="M618 104a7 9 0 0 1 14 0v18h-14z" fill="#e8a48b"/>
+    <!-- Cathedral east gable -->
+    <path fill-rule="evenodd" d="M752 280V132l20-44 20 44v14q38-34 76 0v-14l20-44 20 44v148zM804 252V190q0-32 26-44 26 12 26 44v62z" fill="#33475a"/>
+    <path d="M778 101l14 31v148h-12zM894 101l14 31v148h-12z" fill="#223448"/>
+    <!-- Low ruined walls -->
+    <path d="M654 252h30v-14h22v20h48v34H654zM908 246h34v-18h16v30h54v-12h22v46H908z" fill="#33475a"/>
+    <!-- Headland -->
+    <path d="M330 330c70-46 150-62 260-66 150-6 330-10 470 4 90 10 150 34 210 62z" fill="#1d3247"/>
+    <path d="M430 330c60-26 120-30 190-30 60 0 90 10 150 8 90-4 160-14 250 0 50 8 90 14 130 22z" fill="#152738"/>
+    <!-- Sea -->
+    <path d="M0 318h1440v82H0z" fill="#2b5c74"/>
+    <path d="M0 318h1440v7H0z" fill="#f0a283" opacity=".55"/>
+    <path d="M0 348c120-10 240 10 360 0s240 10 360 0 240 10 360 0 240 10 360 0v52H0z" fill="#1c435b"/>
+    <path d="M0 376c100 9 200-9 300 0s200-9 300 0 200-9 300 0 200-9 300 0 160-7 240 0v24H0z" fill="#0c2236"/>
+    <path d="M180 338h90M520 341h60M860 338h110M1190 342h70M330 364h70M720 367h90M1040 363h60" stroke="#f0a283" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+  </svg>
+</header>
+
+<main class="in">
+  <h2>Projects</h2>
+  <div class="list">
+
+    <article id="portfolio">
+      <svg viewBox="-18 -18 36 36" aria-hidden="true"><use href="#star"/></svg>
+      <div><h3>This website</h3><p>A home for my projects, built as one page of HTML and CSS.</p><p class="status">In progress</p></div>
+    </article>
+
+    <article id="extension">
+      <svg viewBox="-18 -18 36 36" aria-hidden="true"><use href="#star"/></svg>
+      <div><h3>Chrome extension</h3><p>A small extension that fixes a problem I run into in my own browser.</p><p class="status">In progress</p></div>
+    </article>
+
+    <article id="data">
+      <svg viewBox="-18 -18 36 36" aria-hidden="true"><use href="#star"/></svg>
+      <div><h3>Data story</h3><p>One question, answered with data I collect, clean and chart myself.</p><p class="status">In progress</p></div>
+    </article>
+
+    <article id="ai-tool">
+      <svg viewBox="-18 -18 36 36" aria-hidden="true"><use href="#star"/></svg>
+      <div><h3>AI tool</h3><p>A tool that does one useful job, built on a language model API.</p><p class="status">In progress</p></div>
+    </article>
+
+    <!-- When a project is finished, replace its status line with links:
+    <p><a href="DEMO-URL">Try it</a> &nbsp; <a href="REPO-URL">See the code</a></p> -->
+
+  </div>
+</main>
+
+<footer><div class="in">
+  <span>Stella Fairhurst, St Andrews</span>
+  <a href="https://github.com/StellaFairhurst">GitHub</a>
+  <!-- CONTACT: fill these in, then delete this line and the closing arrow line below
+  <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+  <a href="mailto:YOUR-EMAIL">Email</a>
+  -->
+</div></footer>
+
+</body>
+</html>
